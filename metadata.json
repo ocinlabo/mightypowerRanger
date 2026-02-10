@@ -1,0 +1,7 @@
+{
+  "name": "MightyMorphinAIMorph",
+  "description": "Transform yourself into your favorite Power Rangers hero or villain using Gemini 2.5 Flash Image. Preserve your facial identity while becoming a cinematic legend.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
